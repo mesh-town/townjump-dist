@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Mesh Town
+Label: Mesh Town
+Suite: stable
+Codename: stable
+Date: Tue, 08 Dec 2026 07:12:17 GMT
+Architectures: amd64 arm64 armhf
+Components: main
+Description: townjump packages
+Acquire-By-Hash: yes
+SHA256:
+ 53690626b80ca9d32b8bea41deebb47eb4400293d0ae2c387478ddd5ccf87561 2343 main/binary-amd64/Packages
+ 46d871aaa6e5c40b0b52bb662a7fc2fb31d101b440317ed3095a3046efa27135 593 main/binary-amd64/Packages.gz
+ f518dfc37bf3d8679b91117a943669fdf88f141f3758e45c5a48f20a858647e8 2343 main/binary-arm64/Packages
+ a67962f2f8d0daca7911bf79c258f043a2d049d0d313912dcab41a9933a86b97 591 main/binary-arm64/Packages.gz
+ cf4af3a772d164697695c960e6497a35669e9548904c59d97af3f7735097394f 2343 main/binary-armhf/Packages
+ 7f41afb0fee0d3df158d959e1eb3795242bfadbafb9c0fb4b7319c172e927db1 590 main/binary-armhf/Packages.gz
+SHA512:
+ 0bc688d132515b1b1089d0d7c665405297afcccfebbca4974bbb879b60e38695369651f89d499b64bbc44808efaa3a0e36afe3142733df62b52e0dfae1391014 2343 main/binary-amd64/Packages
+ 3e351797587dab3c01f9b95fb2e8b648b52291c6980e4c91ed51ca29d4ee13b4e083f14d4bc0dd638fda287484252ba4aa36e4d91993062d69ee6d9952201fdb 593 main/binary-amd64/Packages.gz
+ d4142dc219191f560e2883a7e5a83ed5b7c53a7b1c7796a1a20b77b4575e077c7fe722cd3cc6f09e04d57753fcbd3d43fbdc14a508ec210212e5b84001507f9e 2343 main/binary-arm64/Packages
+ 9ccf635406af33bd014363e1335d624fa9868f54d2a94cb85b776623dc63ca380aa573f0666835c803e7ce9ea3d5fad5305c995a07e18f2a56708f28b74b3abb 591 main/binary-arm64/Packages.gz
+ aae7f62dd36b6c11c93112241d9198abac413a34efcde346ebbac104d36b6afb7d2e17c30fc85874fbafae01bc422062d60ef9ce8e62e5726d815c14ba8416c3 2343 main/binary-armhf/Packages
+ c26c01b3ec80f7d8f37dc5ffc2cb5a48626a9a8ce39f6932bff1d4ed64c7e08e72221f3606de43b8832bd71368b5a403ddcf4dcc132626e918f99e10da32380a 590 main/binary-armhf/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQSb+5xxCL9SYW99qnMnQm81lEBggUCaxet0QAKCRDMnQm81lEB
+gntlAP9AfWzxD2Iu0YFCCW55aaq+D5NHbHSuB7DTh9rIjw7iZwD8C9qTP4q40QiN
+06zUcZvU5IjJRAcMimACv9eQ8z5Tsw0=
+=1Krq
+-----END PGP SIGNATURE-----

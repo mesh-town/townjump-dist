@@ -1,0 +1,59 @@
+Package: townjump
+Version: 0.1.44-1
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 4559
+Section: net
+Priority: optional
+Homepage: https://mesh-town.github.io/townjump/
+Filename: pool/main/t/townjump/townjump_0.1.44-1_arm64.deb
+Size: 2441684
+SHA256: 6935d1f7eae2b2ab2b0eb6c98c40402adeba95261f55ff15f0b0a6f03587a0b4
+Description: Share a local port over a peer-to-peer tunnel with one key
+ Single-binary Rust port of Holesail: share a local port over a peer-to-peer tunnel,
+ reach it anywhere with one key. No server of your own.
+
+Package: townjump
+Version: 0.1.48-1
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 4577
+Section: net
+Priority: optional
+Homepage: https://mesh-town.github.io/townjump/
+Filename: pool/main/t/townjump/townjump_0.1.48-1_arm64.deb
+Size: 2449856
+SHA256: 085c8bc10ab299c06f5eab16ada70fcee19b7389f1a03e03dd8fc71d06e5f6b5
+Description: Share a local port over a peer-to-peer tunnel with one key
+ Single-binary Rust port of Holesail: share a local port over a peer-to-peer tunnel,
+ reach it anywhere with one key. No server of your own.
+
+Package: townjump
+Version: 0.1.59-1
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 4579
+Section: net
+Priority: optional
+Homepage: https://mesh-town.github.io/townjump/
+Filename: pool/main/t/townjump/townjump_0.1.59-1_arm64.deb
+Size: 2431948
+SHA256: 035b85e34099e647f5052906e6a3326bc363f1b079e04881e127be614421c97d
+Description: Share a local port over a peer-to-peer tunnel with one key
+ Single-binary Rust port of Holesail: share a local port over a peer-to-peer tunnel,
+ reach it anywhere with one key. No server of your own.
+
+Package: townjump
+Version: 0.1.62-1
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 4617
+Section: net
+Priority: optional
+Homepage: https://mesh-town.github.io/townjump/
+Filename: pool/main/t/townjump/townjump_0.1.62-1_arm64.deb
+Size: 2447564
+SHA256: 3fe22484bb20edc00ce77a284ccbb64888b83d3ee33946a40d7afa29f63eec26
+Description: Share a local port over a peer-to-peer tunnel with one key
+ Single-binary Rust port of Holesail: share a local port over a peer-to-peer tunnel,
+ reach it anywhere with one key. No server of your own.
